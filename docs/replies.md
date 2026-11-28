@@ -5,7 +5,7 @@ thing. Post a reply word for word: fill in only the part in angle brackets, such
 in a pull request, never in the comment that posts it. A workflow that posts a reply reads the text in the one fenced
 block under its heading, so keep each heading and its single block.
 
-They follow the contribution policy [CONTRIBUTING.md](../CONTRIBUTING.md) states for this repository: `maintainers`.
+They follow the contribution policy [README.md](../README.md) states for this repository: `maintainers`.
 
 ## Declining an Issue
 
@@ -20,7 +20,7 @@ Thank you for the report. We won't take this issue on: <reason>. We're closing i
 Post it when a pull request comes from outside NCodeGroup, then close the pull request.
 
 ```text
-Thank you for the pull request. This repository is public for transparency and doesn't take outside contributions, as CONTRIBUTING.md says, so we're closing it without review.
+Thank you for the pull request. This repository is public for transparency and doesn't take outside contributions, as its README says, so we're closing it without review.
 ```
 
 ## Answering a Claim
