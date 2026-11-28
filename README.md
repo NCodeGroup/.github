@@ -4,6 +4,8 @@ NCodeGroup's organization profile, default community files and workflow template
 NCodeGroup repository that has none of its own; a repository's own file, or its own `.github/ISSUE_TEMPLATE/` folder,
 takes precedence.
 
+This repository is public for transparency and doesn't take outside contributions: only its collaborators open issues and pull requests.
+
 | Default | Files |
 | --- | --- |
 | Organization profile | [profile/README.md](profile/README.md) |
