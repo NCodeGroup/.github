@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: >-
-        An epic is work bigger than one plan. Its stories are filed as its sub-issues, each a Feature, Bug or Task
+        An epic is work bigger than one plan. Its stories are filed as its sub-issues, each a Story, Task or Bug
         that fits one plan, and their "blocked by" links give their order. `/decompose-issue` splits an epic into
         ready stories and files them.
   - type: textarea

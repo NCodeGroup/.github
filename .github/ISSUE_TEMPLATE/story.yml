@@ -1,12 +1,12 @@
-name: Feature
+name: Story
 description: A capability added or changed, small enough for one plan.
-type: Feature
+type: Story
 body:
   - type: markdown
     attributes:
       value: >-
         A story is ready to plan when its outcome, what is not in it and its acceptance are stated, its blockers are
-        closed or will be, every decision it needs is recorded, and it fits one plan. A small, plain feature needs no
+        closed or will be, every decision it needs is recorded, and it fits one plan. A small, plain story needs no
         more than What.
   - type: input
     id: part-of
