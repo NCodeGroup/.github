@@ -26,6 +26,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   and the issue the pull request closes, and says how to sign off commits where a repository asks for a DCO sign-off.
   The default `CONTRIBUTING.md` points to it ([#14](https://github.com/NCodeGroup/.github/issues/14),
   [ADR-0053](docs/decisions/project-template/0053-an-open-repository-asks-outside-contributors-to-sign-off-their-commits.md)).
+- A monthly workflow, `.github/workflows/interaction-limits.yml`, renews the interaction limit `collaborators_only` for
+  six months on every public NCodeGroup repository, archived ones and forks aside, whose `contribution-policy` property
+  is `maintainers`, has no value or has one other than `open` and `curated`. It prints each repository's new expiry and
+  fails when a renewal fails. It runs as an organization-owned GitHub App with repository administration write alone,
+  whose key is a secret of the `interaction-limits` environment
+  ([#16](https://github.com/NCodeGroup/.github/issues/16),
+  [ADR-0052](docs/decisions/project-template/0052-each-repository-states-its-contribution-policy-and-the-baseline-enforces-it.md),
+  [ADR-1002](docs/decisions/1002-the-interaction-limit-renewal-reads-each-repositorys-contribution-policy-property.md)).
 
 ### Changed
 

@@ -39,3 +39,5 @@ jobs:
           persist-credentials: false
       - name: Check the decision index
         run: ./.template/Test-AdrIndex.ps1
+      - name: Test the interaction limit renewal
+        run: ./tests/Test-InteractionLimit.ps1

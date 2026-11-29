@@ -15,7 +15,7 @@ This file belongs to the project: template updates never change it. Keep it unde
 Run from the repository root in PowerShell 7.
 
 - Build: none
-- Test: none yet — add one before the first plan
+- Test: `./tests/Test-InteractionLimit.ps1`
 
 ## Landing
 
