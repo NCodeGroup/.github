@@ -13,7 +13,7 @@ This repository is public for transparency and doesn't take outside contribution
 | Contributing guide | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Code of conduct | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) |
 | Governance | [GOVERNANCE.md](GOVERNANCE.md) |
-| Issue forms | [.github/ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE/): Epic, Story, Task and Bug, each setting its issue type and asking for the sections the project template's Definition of Ready needs ([ADR-0042](docs/decisions/project-template/0042-work-is-planned-as-epics-stories-and-plan-steps-on-a-kanban-flow.md)); blank issues stay available |
+| Issue forms | [.github/ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE/): Epic, Story, Task and Bug, each setting its issue type and asking for the sections the project template's Definition of Ready needs ([ADR-0042](docs/decisions/project-template/0042-work-is-planned-as-epics-stories-and-plan-steps-on-a-kanban-flow.md)); the chooser offers no blank issue to people without write access, and links the security policy and the contribution policy ([ADR-1003](docs/decisions/1003-the-organizations-issue-chooser-offers-no-blank-issue-and-links-the-contribution-policy.md)) |
 | Pull request template | [.github/pull_request_template.md](.github/pull_request_template.md): asks what changes and why, the build and test commands run, the tools that helped, AI agents included, a DCO sign-off only where a repository asks for one, and the issue it closes |
 | Workflow templates | [workflow-templates/](workflow-templates/README.md): NCode code review |
 
