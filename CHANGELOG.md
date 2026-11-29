@@ -21,6 +21,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   chooser links the security policy for vulnerabilities.
 - The default `GOVERNANCE.md` names repositories by one rule: a .NET repository for its root namespace without the
   leading `NCode.`, such as `Buffers`, and every other repository in lowercase kebab case (ADR-1001).
+- A default pull request template, `.github/pull_request_template.md`, for every NCodeGroup repository without one of
+  its own: it asks what changes and why, the build and test commands run, the tools that helped, AI agents included,
+  and the issue the pull request closes, and says how to sign off commits where a repository asks for a DCO sign-off.
+  The default `CONTRIBUTING.md` points to it ([#14](https://github.com/NCodeGroup/.github/issues/14),
+  [ADR-0053](docs/decisions/project-template/0053-an-open-repository-asks-outside-contributors-to-sign-off-their-commits.md)).
 
 ### Changed
 
