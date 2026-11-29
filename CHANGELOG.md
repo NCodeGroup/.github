@@ -21,3 +21,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   chooser links the security policy for vulnerabilities.
 - The default `GOVERNANCE.md` names repositories by one rule: a .NET repository for its root namespace without the
   leading `NCode.`, such as `Buffers`, and every other repository in lowercase kebab case (ADR-1001).
+
+### Changed
+
+- The default `CONTRIBUTING.md` says outside contributions are by invitation unless a repository's own
+  `CONTRIBUTING.md` or `README.md` says otherwise, names the three contribution policies, welcomes issue reports where a
+  repository takes them, and offers `good first issue` tasks only in an `open` repository. The default `GOVERNANCE.md`
+  says a contributor opens issues and pull requests, and comments, where a repository takes them
+  ([#13](https://github.com/NCodeGroup/.github/issues/13),
+  [ADR-0052](docs/decisions/project-template/0052-each-repository-states-its-contribution-policy-and-the-baseline-enforces-it.md)).
