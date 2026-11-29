@@ -77,6 +77,8 @@ change written by hand.
 
 ## This Repository
 
-NCodeGroup/.github holds the organization's profile, its default community files and workflow templates. Changes to it
-follow the rules above and the ones its [AGENTS.md](AGENTS.md) indexes. It has no build or test commands yet; when it
-gets them, add them to `AGENTS.md` and to CI.
+NCodeGroup/.github holds the organization's profile, its default community files and workflow templates. It is public
+for transparency and doesn't take outside contributions, as its
+[README.md](https://github.com/NCodeGroup/.github/blob/main/README.md) says: its policy is `maintainers`. Changes to it
+follow the rules above and the ones its [AGENTS.md](https://github.com/NCodeGroup/.github/blob/main/AGENTS.md) indexes.
+It has no build or test commands yet; when it gets them, add them to `AGENTS.md` and to CI.
