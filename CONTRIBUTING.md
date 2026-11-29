@@ -40,8 +40,11 @@ The rest of this guide says how a change is made, by the maintainers and by anyo
 4. Where the repository keeps a `CHANGELOG.md`, add an entry for each change consumers can see, in the format it
    already uses.
 5. Before you push, run the repository's build and test commands; they must pass.
-6. Open a pull request into the default branch whose description ends with a `Closes #<issue>` line. The default
-   branch takes changes only through pull requests: a maintainer merges yours once CI passes.
+6. Open a pull request into the default branch and fill in its template, the repository's own or
+   [NCodeGroup's default](https://github.com/NCodeGroup/.github/blob/main/.github/pull_request_template.md): what
+   changes and why, the build and test commands you ran, the tools that helped, a sign-off where the repository asks
+   for one, and a closing `Closes #<issue>` line. The default branch takes changes only through pull requests: a
+   maintainer merges yours once CI passes.
 
 ## Review Requirements
 
