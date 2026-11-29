@@ -48,3 +48,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   links the default `CONTRIBUTING.md`, which defers to each repository's own contribution policy, next to the security
   policy ([#15](https://github.com/NCodeGroup/.github/issues/15),
   [ADR-1003](docs/decisions/1003-the-organizations-issue-chooser-offers-no-blank-issue-and-links-the-contribution-policy.md)).
+
+- The organization profile names the coordination repository `Coordination` and links
+  `https://github.com/NCodeGroup/Coordination`, its name under ADR-1001
+  ([NCodeGroup/Coordination#56](https://github.com/NCodeGroup/Coordination/issues/56),
+  [ADR-1001](docs/decisions/1001-a-dotnet-repository-is-named-for-its-root-namespace-and-every-other-repository-in-lowercase.md)).
