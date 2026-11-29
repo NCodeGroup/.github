@@ -3,11 +3,21 @@
 This is the default contributing guide for every NCodeGroup repository that doesn't have a `CONTRIBUTING.md` of its
 own. A repository's own file takes precedence, and so does anything its `README.md` or `AGENTS.md` says.
 
-Issues and pull requests are welcome. Report a vulnerability privately instead, as the
+Outside contributions are by invitation, unless the repository's own `CONTRIBUTING.md` or `README.md` says otherwise:
+issues aren't assigned outside NCodeGroup, and a pull request from someone without write access is merged only when a
+maintainer asked for it. Issue reports are welcome in a repository that takes them, one where GitHub lets you open an
+issue. Report a vulnerability privately instead, as the
 [security policy](https://github.com/NCodeGroup/.github/blob/main/SECURITY.md) says. Everyone taking part follows the
 [Code of Conduct](https://github.com/NCodeGroup/.github/blob/main/CODE_OF_CONDUCT.md), and
-[GOVERNANCE.md](https://github.com/NCodeGroup/.github/blob/main/GOVERNANCE.md) says who decides what. Issues labeled
-`good first issue` are small, self-contained tasks for a first contribution.
+[GOVERNANCE.md](https://github.com/NCodeGroup/.github/blob/main/GOVERNANCE.md) says who decides what.
+
+Each repository states its contribution policy as one of three answers
+([ADR-0052](https://github.com/NCodeGroup/.github/blob/main/docs/decisions/project-template/0052-each-repository-states-its-contribution-policy-and-the-baseline-enforces-it.md)):
+`open`, where outside issues and pull requests are welcome; `curated`, where issues and discussion are welcome and code
+is by invitation while the design settles; and `maintainers`, where the repository is public for transparency and only
+its collaborators open issues and pull requests. A repository that states no policy is enforced as `maintainers`. Only
+in an `open` repository do issues labeled `good first issue` mark small, self-contained tasks for a first contribution.
+The rest of this guide says how a change is made, by the maintainers and by anyone a maintainer invites.
 
 ## Before You Start
 
