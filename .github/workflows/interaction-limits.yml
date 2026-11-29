@@ -1,0 +1,54 @@
+name: Interaction limits
+
+# Renews the collaborators_only interaction limit for six months on every public NCodeGroup repository whose
+# contribution-policy custom property makes it closed, on the first of each month and on demand. A limit lasts six months
+# at most, so the repositories that take no outside contributions stay closed only while someone renews it.
+# tools/Update-InteractionLimit.ps1 prints each new expiry and fails the run when a renewal fails. A GITHUB_TOKEN can't
+# set another repository's limit, so the workflow runs as an organization-owned GitHub App that holds Administration:
+# write and nothing else, and the token it creates asks for that one permission alone. The app's client ID and private
+# key are the variable INTERACTION_LIMITS_CLIENT_ID and the secret INTERACTION_LIMITS_PRIVATE_KEY of the
+# interaction-limits environment, which only the default branch can deploy to. README.md's "Interaction limit renewal"
+# section gives the setup. ADR-0052 in
+# docs/decisions/project-template/0052-each-repository-states-its-contribution-policy-and-the-baseline-enforces-it.md
+# and ADR-1002 in
+# docs/decisions/1002-the-interaction-limit-renewal-reads-each-repositorys-contribution-policy-property.md say why.
+
+on:
+  schedule:
+    - cron: '23 6 1 * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: interaction-limits
+  cancel-in-progress: false
+
+jobs:
+  renew:
+    name: Renew interaction limits
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # Holds the app's client ID and private key; only the default branch can deploy to it.
+    environment: interaction-limits
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # The token can administer repositories and do nothing else; the action revokes it when the job ends.
+      - name: Create a token that can only administer repositories
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.INTERACTION_LIMITS_CLIENT_ID }}
+          private-key: ${{ secrets.INTERACTION_LIMITS_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          permission-administration: write
+      - name: Renew the interaction limits
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: ./tools/Update-InteractionLimit.ps1 -Owner $env:OWNER
