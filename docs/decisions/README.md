@@ -68,3 +68,4 @@ records are indexed in [project-template/](project-template/README.md).
 | [1000](1000-the-review-workflow-template-follows-the-project-templates-caller.md) | The review workflow template follows the project template's caller | Accepted |
 | [1001](1001-a-dotnet-repository-is-named-for-its-root-namespace-and-every-other-repository-in-lowercase.md) | A .NET repository is named for its root namespace, and every other repository in lowercase | Accepted |
 | [1002](1002-the-interaction-limit-renewal-reads-each-repositorys-contribution-policy-property.md) | The interaction limit renewal reads each repository's contribution-policy property | Accepted |
+| [1003](1003-the-organizations-issue-chooser-offers-no-blank-issue-and-links-the-contribution-policy.md) | The organization's issue chooser offers no blank issue and links the contribution policy | Accepted |

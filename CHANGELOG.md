@@ -43,3 +43,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   says a contributor opens issues and pull requests, and comments, where a repository takes them
   ([#13](https://github.com/NCodeGroup/.github/issues/13),
   [ADR-0052](docs/decisions/project-template/0052-each-repository-states-its-contribution-policy-and-the-baseline-enforces-it.md)).
+
+- The default issue chooser offers no blank issue to people without write access, so an issue starts from a form, and
+  links the default `CONTRIBUTING.md`, which defers to each repository's own contribution policy, next to the security
+  policy ([#15](https://github.com/NCodeGroup/.github/issues/15),
+  [ADR-1003](docs/decisions/1003-the-organizations-issue-chooser-offers-no-blank-issue-and-links-the-contribution-policy.md)).
