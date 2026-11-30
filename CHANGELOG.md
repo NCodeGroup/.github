@@ -59,3 +59,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Fixed
 
 - The organization profile's security policy link opens the default `SECURITY.md` instead of a missing page.
+- The `Merge gate` workflow no longer fails on every run with `Pass -Repository <owner/name>.`: the project
+  template's `.template/Test-MergeGate.ps1`, updated to v0.153.3, takes a repository whose name starts with a dot,
+  such as `.github` ([NCodeGroup/project-template#680](https://github.com/NCodeGroup/project-template/issues/680)).
