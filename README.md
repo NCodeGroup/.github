@@ -44,3 +44,10 @@ It needs a one-time setup by an organization owner:
 
 `./tools/Update-InteractionLimit.ps1` runs the same renewal from a shell whose `gh` is signed in as an owner, and
 [tests/Test-InteractionLimit.ps1](tests/Test-InteractionLimit.ps1) tests it.
+
+## Development
+
+The quickest way to start is the dev container: open the repository in a GitHub Codespace, or in VS Code with the Dev
+Containers extension, and [.devcontainer/devcontainer.json](.devcontainer/devcontainer.json) installs PowerShell 7, so
+the commands above run as they are. Without it, install Git and PowerShell 7. Run every command from the repository
+root in PowerShell 7; `./tests/Test-InteractionLimit.ps1` runs the tests.
