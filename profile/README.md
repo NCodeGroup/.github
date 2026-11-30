@@ -9,4 +9,4 @@ Open-source .NET libraries and the tooling around them.
 - **[code-review](https://github.com/NCodeGroup/code-review)**: AI pull request review for NCodeGroup repositories, posted as `ncode-review[bot]`.
 - **Libraries**: [Buffers](https://github.com/NCodeGroup/Buffers), [Base64Url](https://github.com/NCodeGroup/Base64Url), [Mediator](https://github.com/NCodeGroup/Mediator), [PropertyBag](https://github.com/NCodeGroup/PropertyBag), [Collections.Providers](https://github.com/NCodeGroup/Collections.Providers), [NCode.Disposables](https://github.com/NCodeGroup/NCode.Disposables), and others.
 
-To report a security problem, see the [security policy](SECURITY.md).
+To report a security problem, see the [security policy](https://github.com/NCodeGroup/.github/blob/main/SECURITY.md).
