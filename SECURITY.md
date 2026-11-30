@@ -19,8 +19,8 @@ Only the latest published version of a package is supported, unless the reposito
 
 ## Verify a release
 
-NCodeGroup repositories publish their releases as immutable, as the project template's repository baseline sets them:
-once a release is published, its tag and files can't change, and GitHub signs an attestation of them.
+Where an NCodeGroup repository's releases are immutable, as the project template's repository baseline sets them, a
+published release's tag and files can't change, and GitHub signs an attestation of them.
 `gh release verify <tag> --repo NCodeGroup/<repository>` checks a release's attestation, and
 `gh release verify-asset <tag> <file> --repo NCodeGroup/<repository>` checks a file downloaded from it. A repository's
 own `SECURITY.md` says how to verify its signed tags and packages, where it has them.
