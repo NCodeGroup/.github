@@ -34,7 +34,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   ([#16](https://github.com/NCodeGroup/.github/issues/16),
   [ADR-0052](docs/decisions/project-template/0052-each-repository-states-its-contribution-policy-and-the-baseline-enforces-it.md),
   [ADR-1002](docs/decisions/1002-the-interaction-limit-renewal-reads-each-repositorys-contribution-policy-property.md)).
-
 - The default `SECURITY.md` says how to verify a release of an NCodeGroup repository, with `gh release verify` and
   `gh release verify-asset`.
 
