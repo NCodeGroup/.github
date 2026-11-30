@@ -35,6 +35,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   [ADR-0052](docs/decisions/project-template/0052-each-repository-states-its-contribution-policy-and-the-baseline-enforces-it.md),
   [ADR-1002](docs/decisions/1002-the-interaction-limit-renewal-reads-each-repositorys-contribution-policy-property.md)).
 
+- The default `SECURITY.md` says how to verify a release of an NCodeGroup repository, with `gh release verify` and
+  `gh release verify-asset`.
+
 ### Changed
 
 - The default `CONTRIBUTING.md` says outside contributions are by invitation unless a repository's own
@@ -53,3 +56,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   `https://github.com/NCodeGroup/Coordination`, its name under ADR-1001
   ([NCodeGroup/Coordination#56](https://github.com/NCodeGroup/Coordination/issues/56),
   [ADR-1001](docs/decisions/1001-a-dotnet-repository-is-named-for-its-root-namespace-and-every-other-repository-in-lowercase.md)).
+
+### Fixed
+
+- The organization profile's security policy link opens the default `SECURITY.md` instead of a missing page.
