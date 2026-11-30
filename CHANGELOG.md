@@ -56,6 +56,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   ([NCodeGroup/Coordination#56](https://github.com/NCodeGroup/Coordination/issues/56),
   [ADR-1001](docs/decisions/1001-a-dotnet-repository-is-named-for-its-root-namespace-and-every-other-repository-in-lowercase.md)).
 
+- The `Merge gate` workflow names `tools/Set-RepositoryBaseline.ps1 -Repo NCodeGroup/.github` alone as the fix for a
+  required check the default branch doesn't require: the project template's `.template/Test-MergeGate.ps1`, updated
+  to v0.154.0, has the baseline require each check the default branch's `.copier-answers.yml` implies
+  ([ADR-0068](docs/decisions/project-template/0068-a-repositorys-answers-are-its-manifest-and-the-baseline-needs-only-its-name.md)).
+
 ### Fixed
 
 - The organization profile's security policy link opens the default `SECURITY.md` instead of a missing page.
