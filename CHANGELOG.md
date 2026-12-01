@@ -36,6 +36,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   [ADR-1002](docs/decisions/1002-the-interaction-limit-renewal-reads-each-repositorys-contribution-policy-property.md)).
 - The default `SECURITY.md` says how to verify a release of an NCodeGroup repository, with `gh release verify` and
   `gh release verify-asset`.
+- `/run-epic #<number>`, from the project template updated to v0.156.0, takes an epic in this repository from open
+  to closed, one pass per run: it advances each story by at most one action through `/run-issues-all-in`,
+  `/run-feedback`, `/ship-plan` and `/finish-plan`, edits one status comment on the epic, and under `merge: person`
+  stops each story at the merge recommendation
+  ([NCodeGroup/project-template#657](https://github.com/NCodeGroup/project-template/issues/657)).
 
 ### Changed
 
@@ -70,6 +75,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   template does, and the code review workflow drops its expired cooldown note for NCode Review v1.7.0
   ([NCodeGroup/project-template#671](https://github.com/NCodeGroup/project-template/issues/671),
   [NCodeGroup/project-template#644](https://github.com/NCodeGroup/project-template/issues/644)).
+
+- The project template's agent workflow, updated to v0.156.0, opens each merge recommendation with
+  `Autopilot: ready to merge at <sha>.`, and `/plan-template-update` and `/ship-plan` judge every open follow-up
+  issue against a template update, so its pull request closes each one the update completes
+  ([NCodeGroup/project-template#657](https://github.com/NCodeGroup/project-template/issues/657),
+  [NCodeGroup/project-template#698](https://github.com/NCodeGroup/project-template/issues/698)).
 
 ### Fixed
 
