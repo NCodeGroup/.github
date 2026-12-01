@@ -41,6 +41,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   `/run-feedback`, `/ship-plan` and `/finish-plan`, edits one status comment on the epic, and under `merge: person`
   stops each story at the merge recommendation
   ([NCodeGroup/project-template#657](https://github.com/NCodeGroup/project-template/issues/657)).
+- `/run-epic <owner/repo>#<number>`, from the project template updated to v0.158.0, runs an epic in another
+  repository, such as a planning repository, across the repositories its Repositories callout names, and holds a
+  story until its blocker's release, container images included, is published
+  ([NCodeGroup/project-template#658](https://github.com/NCodeGroup/project-template/issues/658),
+  [NCodeGroup/project-template#705](https://github.com/NCodeGroup/project-template/issues/705),
+  [ADR-0070](docs/decisions/project-template/0070-a-story-blocked-by-a-release-starts-once-the-release-is-published.md),
+  [ADR-0072](docs/decisions/project-template/0072-a-story-blocked-by-an-image-release-starts-once-the-registry-lists-its-digest.md)).
 
 ### Changed
 
@@ -82,6 +89,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   ([NCodeGroup/project-template#657](https://github.com/NCodeGroup/project-template/issues/657),
   [NCodeGroup/project-template#698](https://github.com/NCodeGroup/project-template/issues/698)).
 
+- `AGENTS.md`'s Landing section, from the project template updated to v0.158.0, says `tag-release.yml` starts
+  `publish-image.yml` where a repository builds a container image, and the default `SECURITY.md` says a repository's
+  own `SECURITY.md` says how to verify its container images
+  ([NCodeGroup/project-template#706](https://github.com/NCodeGroup/project-template/issues/706),
+  [ADR-0071](docs/decisions/project-template/0071-a-release-publishes-its-container-image-to-the-github-container-registry.md)).
+
 ### Fixed
 
 - The organization profile's security policy link opens the default `SECURITY.md` instead of a missing page.
@@ -94,3 +107,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   ([NCodeGroup/project-template#688](https://github.com/NCodeGroup/project-template/issues/688),
   [NCodeGroup/project-template#694](https://github.com/NCodeGroup/project-template/issues/694),
   [NCodeGroup/project-template#687](https://github.com/NCodeGroup/project-template/issues/687)).
+- The project template's agent workflow, updated to v0.156.1, leaves Dependabot's update jobs out of Stop the Line,
+  so a failed one no longer holds back a merge recommendation, and `/plan-template-update` takes the hunk an open
+  follow-up asks for in a project-owned file once the reason an earlier update deferred it has passed
+  ([NCodeGroup/project-template#702](https://github.com/NCodeGroup/project-template/issues/702),
+  [NCodeGroup/project-template#701](https://github.com/NCodeGroup/project-template/issues/701),
+  [ADR-0069](docs/decisions/project-template/0069-a-dependabot-update-job-doesnt-stop-the-line.md)).

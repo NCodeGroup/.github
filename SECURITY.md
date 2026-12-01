@@ -23,4 +23,4 @@ Where an NCodeGroup repository's releases are immutable, as the project template
 published release's tag and files can't change, and GitHub signs an attestation of them.
 `gh release verify <tag> --repo NCodeGroup/<repository>` checks a release's attestation, and
 `gh release verify-asset <tag> <file> --repo NCodeGroup/<repository>` checks a file downloaded from it. A repository's
-own `SECURITY.md` says how to verify its signed tags and packages, where it has them.
+own `SECURITY.md` says how to verify its signed tags, packages and container images, where it has them.
