@@ -66,9 +66,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   heading anchor ([NCodeGroup/project-template#678](https://github.com/NCodeGroup/project-template/issues/678),
   [NCodeGroup/project-template#674](https://github.com/NCodeGroup/project-template/issues/674)).
 
+- The project template's files, updated to v0.154.5, explain the CodeQL workflow's dot-folder filter as the
+  template does, and the code review workflow drops its expired cooldown note for NCode Review v1.7.0
+  ([NCodeGroup/project-template#671](https://github.com/NCodeGroup/project-template/issues/671),
+  [NCodeGroup/project-template#644](https://github.com/NCodeGroup/project-template/issues/644)).
+
 ### Fixed
 
 - The organization profile's security policy link opens the default `SECURITY.md` instead of a missing page.
 - The `Merge gate` workflow no longer fails on every run with `Pass -Repository <owner/name>.`: the project
   template's `.template/Test-MergeGate.ps1`, updated to v0.153.3, takes a repository whose name starts with a dot,
   such as `.github` ([NCodeGroup/project-template#680](https://github.com/NCodeGroup/project-template/issues/680)).
+- The project template's agent workflow, updated to v0.154.5, recommends the merge of a pull request whose first
+  review has no finding, reads a pull request merged after Update branch as landed, and keeps each update's Copier
+  clone in a folder of its own, so updates running at once no longer fail
+  ([NCodeGroup/project-template#688](https://github.com/NCodeGroup/project-template/issues/688),
+  [NCodeGroup/project-template#694](https://github.com/NCodeGroup/project-template/issues/694),
+  [NCodeGroup/project-template#687](https://github.com/NCodeGroup/project-template/issues/687)).
