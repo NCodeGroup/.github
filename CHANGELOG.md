@@ -61,6 +61,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   to v0.154.0, has the baseline require each check the default branch's `.copier-answers.yml` implies
   ([ADR-0068](docs/decisions/project-template/0068-a-repositorys-answers-are-its-manifest-and-the-baseline-needs-only-its-name.md)).
 
+- The project template's files, updated to v0.154.1, wrap their comment lines at 120 columns, and
+  `docs/best-practices-criteria.md` links `SECURITY.md`, `GOVERNANCE.md` and `docs/assurance-case.md` without a
+  heading anchor ([NCodeGroup/project-template#678](https://github.com/NCodeGroup/project-template/issues/678),
+  [NCodeGroup/project-template#674](https://github.com/NCodeGroup/project-template/issues/674)).
+
 ### Fixed
 
 - The organization profile's security policy link opens the default `SECURITY.md` instead of a missing page.
