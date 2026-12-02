@@ -95,11 +95,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   ([NCodeGroup/project-template#706](https://github.com/NCodeGroup/project-template/issues/706),
   [ADR-0071](docs/decisions/project-template/0071-a-release-publishes-its-container-image-to-the-github-container-registry.md)).
 
-- The project template's files, updated to v0.162.0: `tag-release.yml` also runs every hour, so a release whose push
-  event GitHub dropped is still found where a repository tags releases; `code-review-auto-merge.yml` turns auto-merge
-  on for an NCode Review pin bump only where the target branch's rules require a status check; the agent workflow
-  stops the line when a workflow that a merge commit's push should start never runs on it within two hours; and a
-  dependent issue it files starts once its blocker's release is published
+- The project template's files, updated to v0.162.0: where a repository tags releases, `tag-release.yml` also runs
+  every hour to find a release whose push event GitHub dropped, though not here, where `AGENTS.md` says
+  `release: none`; `code-review-auto-merge.yml` turns auto-merge on for an NCode Review pin bump only where the target
+  branch's rules require a status check; the agent workflow stops the line when a workflow that a merge commit's push
+  should start never runs on it within two hours; and a dependent issue it files starts once its blocker's release is
+  published
   ([NCodeGroup/project-template#710](https://github.com/NCodeGroup/project-template/issues/710),
   [NCodeGroup/project-template#731](https://github.com/NCodeGroup/project-template/issues/731),
   [NCodeGroup/project-template#737](https://github.com/NCodeGroup/project-template/issues/737),
