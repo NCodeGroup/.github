@@ -95,6 +95,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   ([NCodeGroup/project-template#706](https://github.com/NCodeGroup/project-template/issues/706),
   [ADR-0071](docs/decisions/project-template/0071-a-release-publishes-its-container-image-to-the-github-container-registry.md)).
 
+- The project template's files, updated to v0.162.0: `tag-release.yml` also runs every hour, so a release whose push
+  event GitHub dropped is still found where a repository tags releases; `code-review-auto-merge.yml` turns auto-merge
+  on for an NCode Review pin bump only where the target branch's rules require a status check; the agent workflow
+  stops the line when a workflow that a merge commit's push should start never runs on it within two hours; and a
+  dependent issue it files starts once its blocker's release is published
+  ([NCodeGroup/project-template#710](https://github.com/NCodeGroup/project-template/issues/710),
+  [NCodeGroup/project-template#731](https://github.com/NCodeGroup/project-template/issues/731),
+  [NCodeGroup/project-template#737](https://github.com/NCodeGroup/project-template/issues/737),
+  [NCodeGroup/project-template#739](https://github.com/NCodeGroup/project-template/issues/739),
+  [ADR-0080](docs/decisions/project-template/0080-a-push-workflow-that-doesnt-run-on-a-merge-commit-stops-the-line.md)).
+
+- The default `SECURITY.md` says a repository's own `SECURITY.md` says how to verify its Helm charts too, where it
+  publishes them ([NCodeGroup/project-template#719](https://github.com/NCodeGroup/project-template/issues/719),
+  [ADR-0076](docs/decisions/project-template/0076-a-release-publishes-each-helm-chart-after-its-images.md)).
+
 ### Fixed
 
 - The organization profile's security policy link opens the default `SECURITY.md` instead of a missing page.
