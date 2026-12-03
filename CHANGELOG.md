@@ -111,6 +111,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   publishes them ([NCodeGroup/project-template#719](https://github.com/NCodeGroup/project-template/issues/719),
   [ADR-0076](docs/decisions/project-template/0076-a-release-publishes-each-helm-chart-after-its-images.md)).
 
+- The project template's files, updated to v0.165.0: each later plan writes its changelog entries to a file of its
+  own in `changelog.d/` instead of editing this file, so plans that run at the same time don't conflict on it, though
+  nothing folds those files into this changelog yet in a repository that tags no releases, as this one doesn't; and
+  `AGENTS.md`'s Landing section says that a workflow whose `push` trigger takes a merge commit and that has no run on
+  it two hours after the commit landed stops the line, as a failed run does
+  ([NCodeGroup/project-template#744](https://github.com/NCodeGroup/project-template/issues/744),
+  [NCodeGroup/project-template#746](https://github.com/NCodeGroup/project-template/issues/746),
+  [NCodeGroup/project-template#771](https://github.com/NCodeGroup/project-template/issues/771),
+  [ADR-0080](docs/decisions/project-template/0080-a-push-workflow-that-doesnt-run-on-a-merge-commit-stops-the-line.md),
+  [ADR-0081](docs/decisions/project-template/0081-changelog-entries-are-a-file-per-plan-and-the-merge-settles-the-version.md)).
+
+- The default `CONTRIBUTING.md` says that a repository with a `changelog.d/README.md` writes a change's changelog
+  entries to a file of its own in `changelog.d/` instead of editing `CHANGELOG.md`
+  ([ADR-0081](docs/decisions/project-template/0081-changelog-entries-are-a-file-per-plan-and-the-merge-settles-the-version.md)).
+
 ### Fixed
 
 - The organization profile's security policy link opens the default `SECURITY.md` instead of a missing page.
@@ -129,3 +144,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   ([NCodeGroup/project-template#702](https://github.com/NCodeGroup/project-template/issues/702),
   [NCodeGroup/project-template#701](https://github.com/NCodeGroup/project-template/issues/701),
   [ADR-0069](docs/decisions/project-template/0069-a-dependabot-update-job-doesnt-stop-the-line.md)).
+- The CodeQL workflow, from the project template updated to v0.165.0, skips its jobs in a merge queue, so a queue
+  that merges before CodeQL's upload no longer leaves a failed run on the merge commit
+  ([NCodeGroup/project-template#764](https://github.com/NCodeGroup/project-template/issues/764),
+  [ADR-0084](docs/decisions/project-template/0084-a-merge-queues-codeql-run-analyzes-nothing.md)).

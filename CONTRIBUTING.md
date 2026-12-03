@@ -38,7 +38,8 @@ The rest of this guide says how a change is made, by the maintainers and by anyo
 3. Work on a short-lived branch from the default branch. A change that adds or changes behavior adds or updates the
    automated tests that cover it.
 4. Where the repository keeps a `CHANGELOG.md`, add an entry for each change consumers can see, in the format it
-   already uses.
+   already uses. Where it has a `changelog.d/README.md`, write the change's entries to a file of its own in
+   `changelog.d/`, as that file says, instead of editing `CHANGELOG.md`.
 5. Before you push, run the repository's build and test commands; they must pass.
 6. Open a pull request into the default branch and fill in its template, the repository's own or
    [NCodeGroup's default](https://github.com/NCodeGroup/.github/blob/main/.github/pull_request_template.md): what
