@@ -57,44 +57,36 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   says a contributor opens issues and pull requests, and comments, where a repository takes them
   ([#13](https://github.com/NCodeGroup/.github/issues/13),
   [ADR-0052](docs/decisions/project-template/0052-each-repository-states-its-contribution-policy-and-the-baseline-enforces-it.md)).
-
 - The default issue chooser offers no blank issue to people without write access, so an issue starts from a form, and
   links the default `CONTRIBUTING.md`, which defers to each repository's own contribution policy, next to the security
   policy ([#15](https://github.com/NCodeGroup/.github/issues/15),
   [ADR-1003](docs/decisions/1003-the-organizations-issue-chooser-offers-no-blank-issue-and-links-the-contribution-policy.md)).
-
 - The organization profile names the coordination repository `Coordination` and links
   `https://github.com/NCodeGroup/Coordination`, its name under ADR-1001
   ([NCodeGroup/Coordination#56](https://github.com/NCodeGroup/Coordination/issues/56),
   [ADR-1001](docs/decisions/1001-a-dotnet-repository-is-named-for-its-root-namespace-and-every-other-repository-in-lowercase.md)).
-
 - The `Merge gate` workflow names `tools/Set-RepositoryBaseline.ps1 -Repo NCodeGroup/.github` alone as the fix for a
   required check the default branch doesn't require: the project template's `.template/Test-MergeGate.ps1`, updated
   to v0.154.0, has the baseline require each check the default branch's `.copier-answers.yml` implies
   ([ADR-0068](docs/decisions/project-template/0068-a-repositorys-answers-are-its-manifest-and-the-baseline-needs-only-its-name.md)).
-
 - The project template's files, updated to v0.154.1, wrap their comment lines at 120 columns, and
   `docs/best-practices-criteria.md` links `SECURITY.md`, `GOVERNANCE.md` and `docs/assurance-case.md` without a
   heading anchor ([NCodeGroup/project-template#678](https://github.com/NCodeGroup/project-template/issues/678),
   [NCodeGroup/project-template#674](https://github.com/NCodeGroup/project-template/issues/674)).
-
 - The project template's files, updated to v0.154.5, explain the CodeQL workflow's dot-folder filter as the
   template does, and the code review workflow drops its expired cooldown note for NCode Review v1.7.0
   ([NCodeGroup/project-template#671](https://github.com/NCodeGroup/project-template/issues/671),
   [NCodeGroup/project-template#644](https://github.com/NCodeGroup/project-template/issues/644)).
-
 - The project template's agent workflow, updated to v0.156.0, opens each merge recommendation with
   `Autopilot: ready to merge at <sha>.`, and `/plan-template-update` and `/ship-plan` judge every open follow-up
   issue against a template update, so its pull request closes each one the update completes
   ([NCodeGroup/project-template#657](https://github.com/NCodeGroup/project-template/issues/657),
   [NCodeGroup/project-template#698](https://github.com/NCodeGroup/project-template/issues/698)).
-
 - `AGENTS.md`'s Landing section, from the project template updated to v0.158.0, says `tag-release.yml` starts
   `publish-image.yml` where a repository builds a container image, and the default `SECURITY.md` says a repository's
   own `SECURITY.md` says how to verify its container images
   ([NCodeGroup/project-template#706](https://github.com/NCodeGroup/project-template/issues/706),
   [ADR-0071](docs/decisions/project-template/0071-a-release-publishes-its-container-image-to-the-github-container-registry.md)).
-
 - The project template's files, updated to v0.162.0: where a repository tags releases, `tag-release.yml` also runs
   every hour to find a release whose push event GitHub dropped, though not here, where `AGENTS.md` says
   `release: none`; `code-review-auto-merge.yml` turns auto-merge on for an NCode Review pin bump only where the target
@@ -106,11 +98,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   [NCodeGroup/project-template#737](https://github.com/NCodeGroup/project-template/issues/737),
   [NCodeGroup/project-template#739](https://github.com/NCodeGroup/project-template/issues/739),
   [ADR-0080](docs/decisions/project-template/0080-a-push-workflow-that-doesnt-run-on-a-merge-commit-stops-the-line.md)).
-
 - The default `SECURITY.md` says a repository's own `SECURITY.md` says how to verify its Helm charts too, where it
   publishes them ([NCodeGroup/project-template#719](https://github.com/NCodeGroup/project-template/issues/719),
   [ADR-0076](docs/decisions/project-template/0076-a-release-publishes-each-helm-chart-after-its-images.md)).
-
 - The project template's files, updated to v0.165.0: each later plan writes its changelog entries to a file of its
   own in `changelog.d/` instead of editing this file, so plans that run at the same time don't conflict on it, though
   nothing folds those files into this changelog yet in a repository that tags no releases, as this one doesn't; and
@@ -121,10 +111,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   [NCodeGroup/project-template#771](https://github.com/NCodeGroup/project-template/issues/771),
   [ADR-0080](docs/decisions/project-template/0080-a-push-workflow-that-doesnt-run-on-a-merge-commit-stops-the-line.md),
   [ADR-0081](docs/decisions/project-template/0081-changelog-entries-are-a-file-per-plan-and-the-merge-settles-the-version.md)).
-
 - The default `CONTRIBUTING.md` says that a repository with a `changelog.d/README.md` writes a change's changelog
   entries to a file of its own in `changelog.d/` instead of editing `CHANGELOG.md`
   ([ADR-0081](docs/decisions/project-template/0081-changelog-entries-are-a-file-per-plan-and-the-merge-settles-the-version.md)).
+- The project template's files, updated to v0.166.0: in this repository, which tags no releases,
+  `.template/Publish-Release.ps1 -Fold` writes each entry file in `changelog.d/` into this changelog's
+  `## [Unreleased]` and deletes it, so a template update's plan folds them; `-Notes <version> -OutFile <file>` writes
+  a release's notes; `changelog.d/README.md` says how to release by hand; and the comments above the visibility
+  step in the template's workflows say where a project lists its own copies of that step
+  ([NCodeGroup/project-template#771](https://github.com/NCodeGroup/project-template/issues/771),
+  [NCodeGroup/project-template#772](https://github.com/NCodeGroup/project-template/issues/772),
+  [NCodeGroup/project-template#773](https://github.com/NCodeGroup/project-template/issues/773),
+  [NCodeGroup/project-template#774](https://github.com/NCodeGroup/project-template/issues/774),
+  [ADR-0087](docs/decisions/project-template/0087-notes-come-from-publish-release-and-release-none-folds-every-entry-file.md)).
 
 ### Fixed
 
