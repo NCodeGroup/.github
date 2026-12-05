@@ -124,6 +124,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   [NCodeGroup/project-template#773](https://github.com/NCodeGroup/project-template/issues/773),
   [NCodeGroup/project-template#774](https://github.com/NCodeGroup/project-template/issues/774),
   [ADR-0087](docs/decisions/project-template/0087-notes-come-from-publish-release-and-release-none-folds-every-entry-file.md)).
+- The project template's files, updated to v0.167.1: `/run-epic` asks once, before its first action, whether to run
+  one pass or run on autopilot, and gives each answer's cost; on autopilot it runs passes back to back until the epic
+  closes or every story left waits on a person, and `mode:pass` or `mode:autopilot` in the request answers up front;
+  a Claude Code cloud session's hourly `/run-epic` check-in runs one pass with `mode:pass`; and `/ship-plan` and
+  `/run-issues` say that a pull request a renumber or merge step merged the default branch into merges with a merge
+  commit or a squash, never by rebasing
+  ([NCodeGroup/project-template#776](https://github.com/NCodeGroup/project-template/issues/776),
+  [NCodeGroup/project-template#778](https://github.com/NCodeGroup/project-template/issues/778),
+  [ADR-0088](docs/decisions/project-template/0088-the-epic-runner-asks-once-whether-to-run-one-pass-or-run-on-autopilot.md),
+  [ADR-0089](docs/decisions/project-template/0089-a-pull-request-holding-a-merge-of-the-default-branch-never-lands-by-rebasing.md)).
 
 ### Fixed
 
