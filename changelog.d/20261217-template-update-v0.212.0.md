@@ -21,8 +21,8 @@
   [NCodeGroup/project-template#1366](https://github.com/NCodeGroup/project-template/issues/1366),
   [ADR-0909](docs/decisions/project-template/0909-a-session-on-any-model-starts-plan-fable-which-hands-the-planning-to-a-subagent-on-fable.md),
   [ADR-0912](docs/decisions/project-template/0912-a-pull-request-whose-plan-fixes-the-failed-runs-lands-while-the-line-is-stopped.md)).
-- `AGENTS.md`'s Landing description names that exception, and the decision record template and
-  `docs/decisions/README.md` say that a record several later records amend keeps each number in its status note and
-  that a record's date is the UTC day it is written
+- `AGENTS.md`'s Landing description names that exception, the decision record template says that a record's date is
+  the UTC day it is written, and the template and `docs/decisions/README.md` both say that a record several later
+  records amend keeps each number in its status note
   ([NCodeGroup/project-template#1382](https://github.com/NCodeGroup/project-template/issues/1382),
   [NCodeGroup/project-template#1446](https://github.com/NCodeGroup/project-template/issues/1446)).
