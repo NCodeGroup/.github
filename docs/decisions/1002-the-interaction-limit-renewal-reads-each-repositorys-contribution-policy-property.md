@@ -47,7 +47,7 @@ The renewal reads every public repository that is neither archived nor a fork, a
 
 ## References
 
-- [ADR-0052](project-template/0052-each-repository-states-its-contribution-policy-and-the-baseline-enforces-it.md)
+- [ADR-0052](project-template/0052-each-repository-states-its-contribution-policy-and-the-baseline-enforces-it.md): each repository states its contribution policy, and the baseline enforces it.
 - [.github/workflows/interaction-limits.yml](../../.github/workflows/interaction-limits.yml)
 - [tools/Update-InteractionLimit.ps1](../../tools/Update-InteractionLimit.ps1)
 - [#16](https://github.com/NCodeGroup/.github/issues/16)
