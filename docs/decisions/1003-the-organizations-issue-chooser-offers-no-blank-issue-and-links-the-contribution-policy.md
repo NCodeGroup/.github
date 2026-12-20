@@ -53,8 +53,10 @@ security policy.
 
 ## References
 
-- [ADR-0042](project-template/0042-work-is-planned-as-epics-stories-and-plan-steps-on-a-kanban-flow.md)
-- [ADR-0052](project-template/0052-each-repository-states-its-contribution-policy-and-the-baseline-enforces-it.md)
+- [ADR-0042](project-template/0042-work-is-planned-as-epics-stories-and-plan-steps-on-a-kanban-flow.md):
+  work is planned as epics, stories and plan steps, on a Kanban flow.
+- [ADR-0052](project-template/0052-each-repository-states-its-contribution-policy-and-the-baseline-enforces-it.md):
+  each repository states its contribution policy, and the baseline enforces it.
 - [.github/ISSUE_TEMPLATE/config.yml](../../.github/ISSUE_TEMPLATE/config.yml)
 - [CONTRIBUTING.md](../../CONTRIBUTING.md)
 - [#15](https://github.com/NCodeGroup/.github/issues/15),
